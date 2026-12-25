@@ -2,22 +2,22 @@
 
 <img src="https://capsule-render.vercel.app/api?type=wave&color=gradient&customColorList=6,11,20&height=180&section=header&text=Ayush%20Singh%20%3B)&fontSize=45&fontColor=ffffff&animation=fadeIn" width="100%"/>
 
-# 👋 Hi, I'm Ayush Singh ;)
+#  Hi, I'm Ayush Singh ;)
 
 ### <span style="color:#00C9FF">Software Developer</span> | <span style="color:#A78BFA">Full-Stack Developer</span> | <span style="color:#F59E0B">AI Explorer</span>
 
 </div>
 
-### 🚀 About Me
+###  About Me
 
-- 💻 Building real-world web applications.
-- 🌱 Learning DSA, Backend Engineering & System Design.
-- ⚡ Working with Java, JavaScript, React, Next.js & Spring Boot.
-- 🤖 Exploring AI, LLMs and startup ideas.
-- 🎥 Teaching DSA at [Code Dot Calm](https://www.youtube.com/@codedotcalm).
-- 🔥 Contributing to open source.
+-  Building real-world web applications.
+-  Learning DSA, Backend Engineering & System Design.
+-  Working with Java, JavaScript, React, Next.js & Spring Boot.
+-  Exploring AI, LLMs and startup ideas.
+-  Teaching DSA at [Code Dot Calm](https://www.youtube.com/@codedotcalm).
+-  Contributing to open source.
 
-### 🛠️ Tech Stack
+###  Tech Stack
 
 **Languages**
 
@@ -47,7 +47,7 @@
 
 <div align="center">
 
-### 💡 Learn. Build. Break. Fix. Repeat. 🚀
+### 💡 Learn. Build. Break. Fix. Repeat. 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
